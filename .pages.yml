@@ -1,0 +1,290 @@
+{
+  "media": [
+    {
+      "name": "images",
+      "label": "Website images",
+      "input": "images",
+      "output": "images",
+      "categories": [
+        "image"
+      ],
+      "rename": "safe"
+    }
+  ],
+  "content": [
+    {
+      "name": "settings",
+      "label": "Website settings",
+      "type": "file",
+      "path": "content/settings.json",
+      "fields": [
+        {
+          "name": "theme",
+          "label": "Published theme",
+          "type": "select",
+          "required": true,
+          "options": {
+            "values": [
+              {
+                "value": "classic",
+                "label": "Classic — original orange"
+              },
+              {
+                "value": "midnight",
+                "label": "Midnight — navy / teal"
+              },
+              {
+                "value": "editorial",
+                "label": "Editorial — ivory / indigo"
+              }
+            ]
+          }
+        },
+        {
+          "name": "email",
+          "label": "Sales email",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "whatsapp",
+          "label": "WhatsApp",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "careers_email",
+          "label": "Careers email",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "logo",
+          "label": "Logo",
+          "type": "image",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "site",
+      "label": "New themes — website content",
+      "type": "file",
+      "path": "content/site.json",
+      "fields": [
+        {
+          "name": "home_title",
+          "label": "home title",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "home_intro",
+          "label": "home intro",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "about_title",
+          "label": "about title",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "about_intro",
+          "label": "about intro",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "mission",
+          "label": "mission",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "vision",
+          "label": "vision",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cta_title",
+          "label": "cta title",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "cta_intro",
+          "label": "cta intro",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "stats",
+          "label": "Stats",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "value",
+              "label": "value",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "label",
+              "label": "label",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "services",
+          "label": "Services",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "values",
+          "label": "Values",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "process",
+          "label": "Process",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "training",
+          "label": "Training",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "projects",
+          "label": "Projects",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "category",
+              "label": "category",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image",
+              "required": true
+            },
+            {
+              "name": "url",
+              "label": "Existing page URL",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "articles",
+          "label": "Articles",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image",
+              "required": true
+            },
+            {
+              "name": "url",
+              "label": "Existing article URL",
+              "type": "string",
+              "required": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

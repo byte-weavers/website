@@ -268,3 +268,6 @@ PY
 touch _site/.nojekyll
 
 echo "Static site built successfully."
+
+# Select the CMS-controlled design after the legacy build.
+python3 scripts/render-modern.py

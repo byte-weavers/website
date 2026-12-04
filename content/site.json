@@ -1,0 +1,229 @@
+{
+  "home_title": "Software engineered for the way your business grows.",
+  "home_intro": "We design, build and improve digital products, combining experienced engineers, thoughtful design and modern software delivery practices.",
+  "about_title": "Good software begins with good engineering.",
+  "about_intro": "Byte Weavers is an India-based software engineering company bringing together experience and fresh thinking. We build web and mobile applications, cloud solutions and developer tools with a focus on maintainability, reliability and long-term value.",
+  "mission": "Help businesses solve meaningful problems through dependable software and thoughtful engineering.",
+  "vision": "Make high-quality software engineering accessible to businesses of every size.",
+  "stats": [
+    {
+      "value": "13+",
+      "label": "Projects delivered"
+    },
+    {
+      "value": "7+",
+      "label": "Clients served"
+    },
+    {
+      "value": "10+",
+      "label": "Team members"
+    },
+    {
+      "value": "15+",
+      "label": "Years of engineering experience"
+    }
+  ],
+  "services": [
+    {
+      "title": "Web engineering",
+      "description": "Build responsive, maintainable web applications that support your business workflows."
+    },
+    {
+      "title": "Mobile applications",
+      "description": "Create useful mobile experiences for customers and teams."
+    },
+    {
+      "title": "Product design",
+      "description": "Turn complex requirements into clear, accessible user experiences."
+    },
+    {
+      "title": "Cloud & DevOps",
+      "description": "Design practical cloud infrastructure and automate software delivery."
+    },
+    {
+      "title": "Quality engineering",
+      "description": "Use automated testing and early feedback to make releases more dependable."
+    },
+    {
+      "title": "eCommerce",
+      "description": "Develop online commerce experiences that fit your business and customers."
+    },
+    {
+      "title": "Developer experience",
+      "description": "Improve engineering workflows with tooling, automation and collaboration."
+    },
+    {
+      "title": "Digital marketing",
+      "description": "Support digital visibility and customer engagement."
+    }
+  ],
+  "values": [
+    {
+      "title": "Best answer wins",
+      "description": "Choose the strongest idea, regardless of who suggests it."
+    },
+    {
+      "title": "Quality by design",
+      "description": "Build quality into the development process rather than treating it as a final step."
+    },
+    {
+      "title": "Transparent partnerships",
+      "description": "Communicate clearly and make technical decisions collaboratively."
+    },
+    {
+      "title": "Long-term thinking",
+      "description": "Design software that can evolve as business needs change."
+    },
+    {
+      "title": "Ownership",
+      "description": "Take responsibility for what we build and deliver."
+    },
+    {
+      "title": "Continuous learning",
+      "description": "Improve our practices through feedback and curiosity."
+    }
+  ],
+  "process": [
+    {
+      "title": "Discover",
+      "description": "Understand your business, users and goals."
+    },
+    {
+      "title": "Architect",
+      "description": "Choose the right solution and technology."
+    },
+    {
+      "title": "Build",
+      "description": "Deliver in increments with regular feedback."
+    },
+    {
+      "title": "Validate",
+      "description": "Test functionality, usability and reliability."
+    },
+    {
+      "title": "Evolve",
+      "description": "Deploy, support and improve the product."
+    }
+  ],
+  "training": [
+    {
+      "title": "Website development",
+      "description": "Learn how to design and build web applications. Enquire about the syllabus and schedule."
+    },
+    {
+      "title": "Mobile development",
+      "description": "Explore mobile application development and practical workflows."
+    },
+    {
+      "title": "Software testing",
+      "description": "Develop skills in testing, quality assurance and defect investigation."
+    },
+    {
+      "title": "Branding",
+      "description": "Explore visual identity and practical design fundamentals."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Paint Party",
+      "category": "Event organisation",
+      "image": "images/portfolio/It-s-Paint-Party-LLC.avif",
+      "url": "portfolio-details-paint.html"
+    },
+    {
+      "title": "TRACE Point",
+      "category": "Self-learning",
+      "image": "images/portfolio/TRACE-point.png",
+      "url": "portfolio-details-trace_point.html"
+    },
+    {
+      "title": "Kérastase Education",
+      "category": "E-learning",
+      "image": "images/portfolio/Kérastase-Education.avif",
+      "url": "portfolio-details-kerastase.html"
+    },
+    {
+      "title": "L’Oréal Professionnel Education",
+      "category": "E-learning",
+      "image": "images/portfolio/L’Oréal-Professionnel-Education.avif",
+      "url": "portfolio-details-Loreal-Professionnel.html"
+    },
+    {
+      "title": "Redken Education",
+      "category": "E-learning",
+      "image": "images/portfolio/Redken-Education-new.avif",
+      "url": "portfolio-details-redken.html"
+    },
+    {
+      "title": "Matrix Education",
+      "category": "E-learning",
+      "image": "images/portfolio/Matrix-Education.avif",
+      "url": "portfolio-details-matrix_educational.html"
+    },
+    {
+      "title": "Linwood Forest",
+      "category": "Insurance",
+      "image": "images/portfolio/linwood-forest.avif",
+      "url": "portfolio-details-linwood_forest_insurance.html"
+    },
+    {
+      "title": "Client manager",
+      "category": "Business software",
+      "image": "images/portfolio/crm.png",
+      "url": "contact-us.html"
+    },
+    {
+      "title": "Deep",
+      "category": "Community",
+      "image": "images/portfolio/Deep.avif",
+      "url": "contact-us.html"
+    },
+    {
+      "title": "Wed Set Go",
+      "category": "Wedding organisation",
+      "image": "images/portfolio/Wed•Set•Go-Wed•Set•Go.avif",
+      "url": "contact-us.html"
+    },
+    {
+      "title": "Roula",
+      "category": "Bike rental",
+      "image": "images/portfolio/Road-Race-Bike-Rental-Bike-Hire-Near-Me-Cycle-On-Rent-High-End-Road-Bike-Rental-New-York-Nyc-Roula.avif",
+      "url": "contact-us.html"
+    },
+    {
+      "title": "CNA NetNurse",
+      "category": "Caregiving",
+      "image": "images/portfolio/CNA-NetNurse.png",
+      "url": "contact-us.html"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Developing real-time applications with Laravel and WebSockets",
+      "image": "images/blogs/Developing-Real-Time-Applications-with-Laravel-and-WebSockets-A-Comprehensive-Guide.jpeg",
+      "url": "developing-real-time-applications-with-laravel-and-websockets-a-comprehensive-guide.html"
+    },
+    {
+      "title": "Why select Laravel for web development?",
+      "image": "images/blogs/laravel-framwork-banner-img.jpg",
+      "url": "laravel-framework-for-result-oriented-web-development.html"
+    },
+    {
+      "title": "Designing a better web for everyone",
+      "image": "images/blogs/creative-user-friendly-banner.jpg",
+      "url": "creating-user-friendly-web.html"
+    },
+    {
+      "title": "Why UX matters in website development",
+      "image": "images/blogs/IMG_0543.jpg",
+      "url": "why-ux-in-website-development-is-important.html"
+    },
+    {
+      "title": "10 mobile application development trends",
+      "image": "images/blogs/mobile-app-trends-img.jpg",
+      "url": "10-popular-mobile-app-development-trend.html"
+    }
+  ],
+  "cta_title": "Your next idea deserves the right engineering partner.",
+  "cta_intro": "Tell us what you are working on. We can explore the right approach together."
+}
